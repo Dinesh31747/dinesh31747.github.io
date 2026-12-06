@@ -220,7 +220,7 @@
       <header>
         <p class="eyebrow">SUBA STUDIOS · CHAIN SPARK: CIRCUIT PUZZLE</p>
         <h1>Chain Spark Privacy Policy</h1>
-        <p class="muted">Last updated: 26 November 2026</p>
+        <p class="muted">Last updated: 6 December 2026</p>
       </header>
       <p>
         Suba Studios, operated by Dinesh Jataprolu in India, develops Chain
@@ -234,17 +234,8 @@
           <li>
             You can play as a guest without connecting a Unity Player Account.
           </li>
-          <li>
-            Account connection enables cloud backup and recovery. Paid
-            cosmetics, where available, require account connection so ownership
-            can be checked.
-          </li>
-          <li>
-            You can turn off <strong>Share playtest data</strong> in Shop &amp;
-            Settings. This controls the game’s future Firebase analytics
-            collection on that installation; it does not delete existing records
-            or control advertising providers.
-          </li>
+          <li>Account connection enables cloud backup and recovery. Paid in-app purchases are disabled in this release.</li>
+          <li>Optional Firebase gameplay analytics is disabled in this release. This does not disable advertising measurement, authentication or cloud-save services.</li>
           <li>
             You can
             <a href="chainspark-delete-account.html"
@@ -270,14 +261,7 @@
         locally for the relevant profile and are not guaranteed to transfer to
         another device.
       </p>
-      <p>
-        If you connect an account, Unity Authentication and Unity Cloud Save
-        process a player identifier and service information, such as IP
-        addresses, to authenticate you and store game progress. Uploaded saves
-        include gameplay progress, Sparks, hints, reward history, supported
-        theme selections and Sparks cosmetic unlocks. Paid purchase ownership is
-        checked separately from game-save backups.
-      </p>
+      <p>If you connect an account, Unity Authentication and Unity Cloud Save process player identifiers, authentication information and service metadata such as IP addresses to authenticate you and store progress. Uploaded saves include gameplay progress, Sparks, hints, reward history, supported theme selections and Sparks cosmetic unlocks. Paid purchase verification is disabled in this release.</p>
       <p>
         Cloud backup requires a successful connection. Uninstalling or clearing
         app storage can remove local progress that has not been uploaded.
@@ -294,84 +278,11 @@
           >Unity’s privacy policy</a
         >.
       </p>
-      <h2>3. Google Play purchases and verification</h2>
-      <p>
-        This section applies when you purchase or restore paid cosmetics in a
-        version where in-app purchases are enabled. Google Play handles checkout
-        and payment details. Suba Studios does not receive your full
-        payment-card number, CVV, UPI PIN or banking password.
-      </p>
-      <p>
-        To check a purchase and associate it with the correct game account, the
-        app sends the cosmetic product ID and Google Play purchase token to our
-        verification service with a Unity authentication token. The service
-        checks the authenticated player identifier and uses Google Play’s
-        purchase API to obtain purchase status and account-association
-        information. Google Play also receives a hashed game-player identifier
-        when checkout is started. Hashing makes this identifier pseudonymous; it
-        does not make it anonymous.
-      </p>
-      <p>
-        This information is used to deliver and restore purchased cosmetics,
-        prevent invalid or duplicate grants, keep different players’ purchases
-        separate, and check cancelled, refunded or revoked purchases. Google
-        Cloud hosts the verification service when it is enabled. The verifier
-        processes purchase checks without maintaining a separate purchase
-        database. Google Play retains its transaction records under its own
-        policies. Hosting services can process connection metadata such as IP
-        address, request time, response status and user-agent information for
-        service operation and security.
-      </p>
-      <p>
-        If you contact support about a purchase, we may ask for the Google Play
-        order ID, product name and relevant account details. Do not email raw
-        purchase tokens or authentication tokens. See
-        <a href="https://policies.google.com/privacy"
-          >Google’s privacy policy</a
-        >
-        and our <a href="chainspark-terms.html">Terms of Service</a>.
-      </p>
-      <h2>4. Gameplay analytics</h2>
-      <p>
-        <strong
-          >Share playtest data is on by default on a fresh installation of the
-          described version.</strong
-        >
-        When enabled, Google Analytics for Firebase receives gameplay events
-        such as level starts, wins, failures, retries, hints and tap rescues.
-        Events may include level and attempt numbers, campaign or daily mode,
-        elapsed time, taps used or remaining, and Sparks spent.
-      </p>
-      <p>
-        Firebase also processes app-instance identifiers, app and
-        operating-system information, session activity and approximate location
-        derived from IP addresses. The Android configuration disables Firebase
-        Analytics’ collection of Android advertising IDs. This does not disable
-        advertising-ID processing by separate advertising SDKs. See
-        <a href="https://firebase.google.com/support/privacy"
-          >Firebase privacy information</a
-        >
-        and
-        <a href="https://policies.google.com/privacy">Google’s privacy policy</a
-        >.
-      </p>
-      <h2>5. Rewarded advertising and trials</h2>
-      <p>
-        Chain Spark uses Unity LevelPlay mediation. Advertising services used
-        for this release include <strong>ironSource Ads and Unity Ads</strong>.
-        Depending on the provider, device settings and privacy choices, these
-        services process device or advertising identifiers, IP addresses and
-        approximate location, ad requests, views and interactions, and
-        diagnostic or performance information.
-      </p>
-      <p>
-        Advertising providers use this information to deliver and measure ads,
-        prevent fraud and maintain their services. Ad-related information may be
-        shared with advertising partners. Processing can begin when an
-        advertising service initializes or requests an ad, before a video is
-        watched. Choosing not to watch an ad does not necessarily stop all SDK
-        processing.
-      </p>
+      <h2>3. Paid purchases</h2><p>Paid in-app purchases and purchase restoration are disabled in this release. The game does not initiate checkout or send new purchase-verification requests. Sparks unlocks and rewarded-ad trials are separate from paid purchases. If you have a record from an earlier test or purchase, contact us for help; do not send purchase tokens, authentication tokens or payment credentials.</p>
+<h2>4. Gameplay analytics</h2><p>Optional Google Analytics for Firebase gameplay-event collection is disabled in this release. The app applies denied analytics and advertising consent settings to Firebase Analytics and disables its collection of Android advertising IDs. Records collected in an earlier version are not automatically deleted by installing this update; you can request deletion using our <a href="chainspark-delete-account.html">data deletion page</a>.</p><p>This is not a claim that the game makes no network requests. Advertising, optional authentication, cloud saves and underlying service operations have their own data processing. See <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
+<h2>5. Rewarded advertising and trials</h2>
+      <p>Chain Spark uses Unity LevelPlay mediation with Unity Ads and ironSource Ads as configured advertising networks. This release requests non-personalized advertising, limits sale/sharing through supported network settings and requests advertising-ID opt-out. These requests do not mean advertising is anonymous or collects no data. Providers may process IP addresses and approximate location, device and app information, ad requests, views and interactions, and diagnostic information for delivery, measurement and fraud prevention.</p>
+      <p>Advertising services can initialize and preload ads when the game starts, before you choose to watch a video. Previously saved advertising restrictions from an earlier privacy screen are retained where present. The game does not collect a new age range or birth date in this release; an existing local age-range record can continue to inform restricted ad requests. Removing the custom popup does not turn an earlier choice into consent.</p><p>Providers may share ad-related information with their advertising partners under their policies. Device-level privacy controls and provider controls still apply. See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity game-player and app-user privacy policy</a>. You can contact us about privacy choices or identifiable advertising data using the address below.</p>
       <p>
         Rewarded ads offer optional benefits such as hints or time-limited
         cosmetic access. The game records reward delivery and, for cosmetic
@@ -440,17 +351,7 @@
                 aggregated reporting can remain longer.
               </td>
             </tr>
-            <tr>
-              <td>Purchase verification</td>
-              <td>
-                The verifier uses submitted tokens to process the request and
-                does not keep a separate purchase database. Google Play
-                maintains its transaction history. Infrastructure and security
-                logs follow the hosting service’s configured retention and
-                applicable audit requirements; contact us for the retention
-                applicable to a specific record.
-              </td>
-            </tr>
+            <tr><td>Purchase-related records</td><td>No new purchase verification is performed by this release. Any historical transaction or support records remain subject to the applicable provider policies and legal retention obligations. Contact us to request deletion of identifiable records under our control.</td></tr>
             <tr>
               <td>Support and deletion correspondence</td>
               <td>
@@ -472,16 +373,7 @@
         </table>
       </div>
       <h2>8. Security, service providers and international processing</h2>
-      <p>
-        Authentication, cloud saving and purchase verification use encrypted
-        network connections, as do the named analytics and advertising services.
-        No storage or transmission system guarantees absolute security. Service
-        providers may process information outside your country. Their roles
-        include authentication and cloud storage (Unity), analytics and payments
-        (Google), verification hosting (Google Cloud where enabled), advertising
-        (Unity LevelPlay, ironSource Ads and Unity Ads), and hosting these pages
-        (GitHub).
-      </p>
+      <p>Authentication and cloud saving use encrypted network connections. No storage or transmission system guarantees absolute security. Providers may process information outside your country. They include Unity for authentication, cloud storage and advertising, Google/Firebase for the installed analytics infrastructure and any historical analytics records, and GitHub for these pages. Purchase-verification services are not used by this release.</p>
       <h2>9. Delete your account or specific data</h2>
       <p>
         Visit our
